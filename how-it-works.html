@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>arbi.linkage | How It Works</title>
+    <style>
+        :root {
+            --primary: #2563eb; /* Professional Blue */
+            --dark: #1e293b;
+            --light: #f8fafc;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            color: var(--dark);
+            background-color: var(--light);
+            line-height: 1.6;
+        }
+
+        header {
+            background: white;
+            padding: 1rem 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: var(--primary);
+        }
+
+        nav {
+            display: flex;
+            gap: 2rem;
+            align-items: center;
+        }
+
+        nav a {
+            color: var(--dark);
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: var(--primary);
+        }
+
+        .hero {
+            text-align: center;
+            padding: 100px 10%;
+            background: linear-gradient(135deg, #2563eb 0%, #1d4ed8 100%);
+            color: white;
+        }
+
+        .hero h1 { font-size: 3rem; margin-bottom: 1rem; }
+
+        .container {
+            padding: 50px 10%;
+        }
+
+        .steps {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 40px;
+            margin-top: 60px;
+        }
+
+        .step-card {
+            background: #f1f5f9;
+            padding: 30px;
+            border-radius: 12px;
+            text-align: center;
+            transition: transform 0.3s;
+        }
+
+        .step-card:hover {
+            transform: translateY(-5px);
+            background: #e2e8f0;
+        }
+
+        .step-number {
+            font-size: 2.5rem;
+            color: var(--primary);
+            margin-bottom: 20px;
+        }
+
+        .section-title {
+            font-size: 2rem;
+            margin-bottom: 30px;
+            color: var(--primary);
+            border-bottom: 3px solid var(--primary);
+            display: inline-block;
+            padding-bottom: 10px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 40px;
+            font-size: 0.9rem;
+            color: #64748b;
+            margin-top: 60px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">arbi.linkage</div>
+        <nav>
+            <a href="home.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+            <a href="how-it-works.html">How It Works</a>
+            <a href="faq.html">FAQ</a>
+            <a href="categories.html">Categories</a>
+            <a href="reviews.html">Reviews</a>
+            <a href="terms.html">Terms</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h1>How It Works</h1>
+        <p>Three simple steps to find the best deals across all platforms</p>
+    </section>
+
+    <div class="container">
+        <div class="steps">
+            <div class="step-card">
+                <div class="step-number">1</div>
+                <h3>Search for a Product</h3>
+                <p>Enter the product you want to buy in our search bar. We'll instantly show you results from 15+ major online retailers.</p>
+            </div>
+            
+            <div class="step-card">
+                <div class="step-number">2</div>
+                <h3>Compare Prices</h3>
+                <p>Our comparison engine shows you not only the best price, but also price differences across all platforms side by side.</p>
+            </div>
+            
+            <div class="step-card">
+                <div class="step-number">3</div>
+                <h3>Shop Directly</h3>
+                <p>Click the "Buy Now" button to go directly to the merchant with the best price - no middlemen, just direct links to the products.</p>
+            </div>
+        </div>
+        
+        <div class="section-title">Why It Works For You</div>
+        <div class="features">
+            <div class="step-card">
+                <h4>✅ Real-Time Pricing</h4>
+                <p>Prices update instantly to reflect current availability across all platforms</p>
+            </div>
+            <div class="step-card">
+                <h4>🔒 Verified Links</h4>
+                <p>All links are verified to go directly to the correct product listings</p>
+            </div>
+            <div class="step-card">
+                <h4>📆 Price History</h4>
+                <p>Track historical prices to make informed purchasing decisions</p>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 arbi.linkage. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>arbi.linkage | FAQ</title>
+    <style>
+        :root {
+            --primary: #2563eb; /* Professional Blue */
+            --dark: #1e293b;
+            --light: #f8fafc;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            color: var(--dark);
+            background-color: var(--light);
+            line-height: 1.6;
+        }
+
+        header {
+            background: white;
+            padding: 1rem 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: var(--primary);
+        }
+
+        nav {
+            display: flex;
+            gap: 2rem;
+            align-items: center;
+        }
+
+        nav a {
+            color: var(--dark);
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: var(--primary);
+        }
+
+        .hero {
+            text-align: center;
+            padding: 100px 10%;
+            background: linear-gradient(135deg, #2563eb 0%, #1d4ed8 100%);
+            color: white;
+        }
+
+        .hero h1 { font-size: 3rem; margin-bottom: 1rem; }
+
+        .container {
+            padding: 50px 10%;
+        }
+
+        .faq-container {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .faq-section {
+            background: #f1f5f9;
+            padding: 30px;
+            border-radius: 12px;
+            margin-bottom: 30px;
+            transition: transform 0.3s;
+        }
+
+        .faq-section:hover {
+            transform: translateY(-3px);
+        }
+
+        .faq-question {
+            font-size: 1.25rem;
+            color: var(--primary);
+            margin-bottom: 15px;
+            cursor: pointer;
+        }
+
+        .faq-answer {
+            display: none;
+            margin-left: 20px;
+        }
+
+        .faq-answer.show {
+            display: block;
+        }
+
+        .section-title {
+            font-size: 2rem;
+            margin-bottom: 30px;
+            color: var(--primary);
+            border-bottom: 3px solid var(--primary);
+            display: inline-block;
+            padding-bottom: 10px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 40px;
+            font-size: 0.9rem;
+            color: #64748b;
+            margin-top: 60px;
+        }
+        
+        @media (max-width: 768px) {
+            .hero {
+                padding: 60px 8%;
+            }
+            
+            .faq-container {
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">arbi.linkage</div>
+        <nav>
+            <a href="home.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+            <a href="how-it-works.html">How It Works</a>
+            <a href="faq.html">FAQ</a>
+            <a href="categories.html">Categories</a>
+            <a href="reviews.html">Reviews</a>
+            <a href="terms.html">Terms</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h1>Frequently Asked Questions</h1>
+        <p>Answers to common questions about shopping and price comparisons</p>
+    </section>
+
+    <div class="container">
+        <div class="faq-container">
+            <h2 class="section-title">Shopping Platform Questions</h2>
+            
+            <div class="faq-section">
+                <div class="faq-question" onclick="toggleFAQ(this)">How does the price comparison work?</div>
+                <div class="faq-answer">
+                    Our system automatically aggregates real-time prices from 15+ platforms. We cross-reference product listings and display the best price available, along with price differences across other major retailers.
+                </div>
+            </div>
+            
+            <div class="faq-section">
+                <div class="faq-question" onclick="toggleFAQ(this)">Do you charge any fees to use the service?</div>
+                <div class="faq-answer">
+                    No - arbi.linkage is completely free to use. We earn no commission from purchases and have no affiliations with any retailers, ensuring our price comparisons remain completely neutral.
+                </div>
+            </div>
+            
+            <div class="faq-section">
+                <div class="faq-question" onclick="toggleFAQ(this)">How are the prices updated?</div>
+                <div class="faq-answer">
+                    Prices are updated in real-time as retailers change their prices. You'll always see the most current pricing when using arbi.linkage's comparison engine.
+                </div>
+            </div>
+
+            <h2 class="section-title">Product Questions</h2>
+            
+            <div class="faq-section">
+                <div class="faq-question" onclick="toggleFAQ(this)">Can I get price alerts for specific products?</div>
+                <div class="faq-answer">
+                    Yes! Create a free account to track price changes and get email alerts when prices drop on products you're interested in.
+                </div>
+            </div>
+            
+            <div class="faq-section">
+                <div class="faq-question" onclick="toggleFAQ(this)">Do you support all product types?</div>
+                <div class="faq-answer">
+                    We support the most common product categories including electronics, home goods, clothing, and more. Let us know if you need help with a specific product type!
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 arbi.linkage. All rights reserved.</p>
+    </footer>
+
+    <script>
+        function toggleFAQ(element) {
+            const answer = element.nextElementSibling;
+            answer.classList.toggle('show');
+            element.style.fontWeight = answer.classList.contains('show') ? 'bold' : 'normal';
+        }
+    </script>
+
+</body>
+</html>

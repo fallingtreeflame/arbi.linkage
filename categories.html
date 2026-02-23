@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>arbi.linkage | Product Categories</title>
+    <style>
+        :root {
+            --primary: #2563eb; /* Professional Blue */
+            --dark: #1e293b;
+            --light: #f8fafc;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            color: var(--dark);
+            background-color: var(--light);
+            line-height: 1.6;
+        }
+
+        header {
+            background: white;
+            padding: 1rem 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: var(--primary);
+        }
+
+        nav {
+            display: flex;
+            gap: 2rem;
+            align-items: center;
+        }
+
+        nav a {
+            color: var(--dark);
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: var(--primary);
+        }
+
+        .hero {
+            text-align: center;
+            padding: 100px 10%;
+            background: linear-gradient(135deg, #2563eb 0%, #1d4ed8 100%);
+            color: white;
+        }
+
+        .hero h1 { font-size: 3rem; margin-bottom: 1rem; }
+
+        .container {
+            padding: 50px 10%;
+        }
+
+        .category-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+
+        .category-card {
+            background: #f1f5f9;
+            padding: 30px;
+            border-radius: 12px;
+            text-align: center;
+            transition: transform 0.3s;
+        }
+
+        .category-card:hover {
+            transform: translateY(-5px);
+            background: #e2e8f0;
+        }
+
+        .category-icon {
+            font-size: 2.5rem;
+            margin-bottom: 15px;
+            color: var(--primary);
+        }
+
+        .category-title {
+            font-size: 1.25rem;
+            margin-bottom: 10px;
+        }
+
+        .shop-button {
+            background: var(--primary);
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 25px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .shop-button:hover {
+            background: #1d4ed8;
+            transform: scale(1.05);
+        }
+
+        footer {
+            text-align: center;
+            padding: 40px;
+            font-size: 0.9rem;
+            color: #64748b;
+            margin-top: 60px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">arbi.linkage</div>
+        <nav>
+            <a href="home.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+            <a href="how-it-works.html">How It Works</a>
+            <a href="faq.html">FAQ</a>
+            <a href="categories.html">Categories</a>
+            <a href="reviews.html">Reviews</a>
+            <a href="terms.html">Terms</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h1>Shop by Category</h1>
+        <p>Browse our most popular product categories to find the best deals across all platforms</p>
+    </section>
+
+    <div class="container">
+        <div class="category-grid">
+            <div class="category-card">
+                <div class="category-icon">📚</div>
+                <div class="category-title">Books</div>
+                <button class="shop-button">Shop Books</button>
+            </div>
+            
+            <div class="category-card">
+                <div class="category-icon">📱</div>
+                <div class="category-title">Electronics</div>
+                <button class="shop-button">Shop Electronics</button>
+            </div>
+            
+            <div class="category-card">
+                <div class="category-icon">🛍️</div>
+                <div class="category-title">Fashion</div>
+                <button class="shop-button">Shop Fashion</button>
+            </div>
+            
+            <div class="category-card">
+                <div class="category-icon">🎮</div>
+                <div class="category-title">Gaming</div>
+                <button class="shop-button">Shop Gaming</button>
+            </div>
+            
+            <div class="category-card">
+                <div class="category-icon">🏡</div>
+                <div class="category-title">Home Goods</div>
+                <button class="shop-button">Shop Home Goods</button>
+            </div>
+            
+            <div class="category-card">
+                <div class="category-icon">🐶</div>
+                <div class="category-title">Pet Supplies</div>
+                <button class="shop-button">Shop Pet Supplies</button>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 arbi.linkage. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>arbi.linkage | Customer Reviews</title>
+    <style>
+        :root {
+            --primary: #2563eb; /* Professional Blue */
+            --dark: #1e293b;
+            --light: #f8fafc;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            color: var(--dark);
+            background-color: var(--light);
+            line-height: 1.6;
+        }
+
+        header {
+            background: white;
+            padding: 1rem 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: var(--primary);
+        }
+
+        nav {
+            display: flex;
+            gap: 2rem;
+            align-items: center;
+        }
+
+        nav a {
+            color: var(--dark);
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: var(--primary);
+        }
+
+        .hero {
+            text-align: center;
+            padding: 100px 10%;
+            background: linear-gradient(135deg, #2563eb 0%, #1d4ed8 100%);
+            color: white;
+        }
+
+        .hero h1 { font-size: 3rem; margin-bottom: 1rem; }
+
+        .container {
+            padding: 50px 10%;
+        }
+
+        .review-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 40px;
+            margin-top: 60px;
+        }
+
+        .review-card {
+            background: #f1f5f9;
+            padding: 30px;
+            border-radius: 12px;
+            text-align: center;
+            transition: transform 0.3s;
+            position: relative;
+        }
+
+        .review-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .review-rating {
+            font-size: 1.5rem;
+            color: #fbbf24;
+            margin-bottom: 15px;
+        }
+
+        .review-author {
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+
+        .review-date {
+            color: #64748b;
+            margin-bottom: 20px;
+        }
+
+        .section-title {
+            font-size: 2rem;
+            margin-bottom: 30px;
+            color: var(--primary);
+            border-bottom: 3px solid var(--primary);
+            display: inline-block;
+            padding-bottom: 10px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 40px;
+            font-size: 0.9rem;
+            color: #64748b;
+            margin-top: 60px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">arbi.linkage</div>
+        <nav>
+            <a href="home.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+            <a href="how-it-works.html">How It Works</a>
+            <a href="faq.html">FAQ</a>
+            <a href="categories.html">Categories</a>
+            <a href="reviews.html">Reviews</a>
+            <a href="terms.html">Terms</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h1>What Our Customers Say</h1>
+        <p>Real reviews from real shoppers who found the best deals through arbi.linkage</p>
+    </section>
+
+    <div class="container">
+        <div class="review-grid">
+            <div class="review-card">
+                <div class="review-rating">⭐⭐⭐⭐⭐</div>
+                <p>"I saved over $500 using arbi.linkage! The comparison engine found me the exact product I needed at the lowest price across all platforms. The direct links work perfectly."</p>
+                <div class="review-author">- Sarah T.</div>
+                <div class="review-date">February 2026</div>
+            </div>
+            
+            <div class="review-card">
+                <div class="review-rating">⭐⭐⭐⭐⭐</div>
+                <p>"As someone who shops online daily, this service has completely changed how I find products. No more tab switching - just the best price, always."</p>
+                <div class="review-author">- David R.</div>
+                <div class="review-date">January 2026</div>
+            </div>
+            
+            <div class="review-card">
+                <div class="review-rating">⭐⭐⭐⭐⭐</div>
+                <p>"The price tracking feature is incredible. I set alerts for a camera I wanted and got it for 30% off when it dropped. Genius!"</p>
+                <div class="review-author">- Maria S.</div>
+                <div class="review-date">December 2025</div>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 arbi.linkage. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>arbi.linkage | About Us</title>
+    <style>
+        :root {
+            --primary: #2563eb; /* Professional Blue */
+            --dark: #1e293b;
+            --light: #f8fafc;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            color: var(--dark);
+            background-color: var(--light);
+            line-height: 1.6;
+        }
+
+        header {
+            background: white;
+            padding: 1rem 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: var(--primary);
+        }
+
+        nav {
+            display: flex;
+            gap: 2rem;
+            align-items: center;
+        }
+
+        nav a {
+            color: var(--dark);
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: var(--primary);
+        }
+
+        .hero {
+            text-align: center;
+            padding: 100px 10%;
+            background: linear-gradient(135deg, #2563eb 0%, #1d4ed8 100%);
+            color: white;
+        }
+
+        .hero h1 { font-size: 3rem; margin-bottom: 1rem; }
+
+        .container {
+            padding: 50px 10%;
+        }
+
+        .about-section {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .mission-statement {
+            font-size: 1.25rem;
+            margin-bottom: 40px;
+            color: #1e293b;
+        }
+
+        .team-section {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 40px;
+            margin-top: 60px;
+        }
+
+        .team-member {
+            background: #f1f5f9;
+            padding: 30px;
+            border-radius: 12px;
+            text-align: center;
+            transition: transform 0.3s;
+        }
+
+        .team-member:hover {
+            transform: translateY(-5px);
+        }
+
+        .section-title {
+            font-size: 2rem;
+            margin-bottom: 30px;
+            color: var(--primary);
+            border-bottom: 3px solid var(--primary);
+            display: inline-block;
+            padding-bottom: 10px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 40px;
+            font-size: 0.9rem;
+            color: #64748b;
+            margin-top: 60px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">arbi.linkage</div>
+        <nav>
+            <a href="home.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+            <a href="how-it-works.html">How It Works</a>
+            <a href="faq.html">FAQ</a>
+            <a href="categories.html">Categories</a>
+            <a href="reviews.html">Reviews</a>
+            <a href="terms.html">Terms</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h1>About arbi.linkage</h1>
+        <p>We're redefining how people shop online by creating a more efficient, price-aware experience</p>
+    </section>
+
+    <div class="container">
+        <div class="about-section">
+            <div class="mission-statement">
+                Our mission is to empower smart shoppers to make informed purchasing decisions by providing a comprehensive shopping platform that unites the best prices from all major online retailers.
+            </div>
+
+            <h2 class="section-title">Our Story</h2>
+            <p>
+                Founded in 2025 by a team of e-commerce professionals, arbi.linkage was created to solve a persistent problem: the hassle of comparing prices across multiple shopping platforms. 
+                We recognized that modern shoppers often waste valuable time jumping between sites to find the best deal, so we developed a solution that does this research for them.
+            </p>
+
+            <h2 class="section-title">Meet Our Team</h2>
+            <div class="team-section">
+                <div class="team-member">
+                    <div class="team-member-name">Jamie Chen</div>
+                    <div class="team-member-role">CEO & Founder</div>
+                    <div class="team-member-bio">E-commerce strategist with 15+ years of experience in online retail and digital pricing solutions</div>
+                </div>
+                
+                <div class="team-member">
+                    <div class="team-member-name">Priya Kapoor</div>
+                    <div class="team-member-role">Chief Technology Officer</div>
+                    <div class="team-member-bio">Expert in price tracking algorithms and scalable data aggregation systems</div>
+                </div>
+                
+                <div class="team-member">
+                    <div class="team-member-name">Luis Fernández</div>
+                    <div class="team-member-role">User Experience Architect</div>
+                    <div class="team-member-bio">Award-winning designer focused on creating intuitive shopping experiences</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 arbi.linkage. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
